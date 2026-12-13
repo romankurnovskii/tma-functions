@@ -8,7 +8,10 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Pinned to 24.04: `ubuntu-latest` moved to 26.04, whose setup-python image
+    # has no Python 3.9 build, so the 3.9 matrix leg died at "Set up Python"
+    # before running a single test. 24.04 carries 3.9-3.13.
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         python-version: ['3.9', '3.10', '3.11', '3.12']

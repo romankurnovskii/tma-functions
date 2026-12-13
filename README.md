@@ -24,7 +24,7 @@ from tma_functions.auth import validate_auth_data
 
 # Example usage for auth data validation
 bot_token = "YOUR_BOT_TOKEN"
-auth_data = "auth_date=1678886400\nhash=YOUR_HASH\nquery_id=YOUR_QUERY_ID\nuser={\"id\":123,\"first_name\":\"John\",\"last_name\":\"Doe\",\"username\":\"john_doe\",\"language_code\":\"en\",\"allows_write_to_pm\":true,\"photo_url\":\"https://example.com/photo.jpg\"}"
+auth_data = 'auth_date=1678886400\nhash=YOUR_HASH\nquery_id=YOUR_QUERY_ID\nuser={"id":123,"first_name":"John","last_name":"Doe","username":"john_doe","language_code":"en","allows_write_to_pm":true,"photo_url":"https://example.com/photo.jpg"}'
 
 user_data = validate_auth_data(bot_token, auth_data)
 if user_data is not None:
